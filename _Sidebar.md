@@ -1,5 +1,3 @@
-**_Sprints_**
-
 ##### **_Sprint_ 0**
  * [Planejamento]()
 
