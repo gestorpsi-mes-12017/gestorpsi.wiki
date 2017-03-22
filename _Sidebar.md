@@ -1,5 +1,5 @@
 ##### **_Sprint_ 0**
- * [Planejamento]()
+ * [Planejamento](https://github.com/gestorpsi-mes-12017/gestorpsi/wiki/Planejamento-Sprint-0)
 
 ##### **_Sprint_ 1**
 
