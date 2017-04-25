@@ -1,0 +1,6 @@
+| **_Issues_**                                                                                                                      | **_Status_**                                                                                                                                    |
+|----------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| [Visualização de clientes por prontuário](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/4)| Finalizado. |
+| [Buscar pelo apelido para usar como o prontuário](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/6)| Finalizado. |
+| [Investigar mais lugares para traduzir](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/5) |Finalizado.|
+| [Visual da Agenda](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/1)                                                    | Finalizado.      |
