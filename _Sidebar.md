@@ -7,4 +7,6 @@
  * [Resultado](https://github.com/gestorpsi-mes-12017/gestorpsi/wiki/ResultadoSprint1)
 
 ##### **_Sprint_ 2**
+ * [Planejamento](https://github.com/gestorpsi-mes-12017/gestorpsi/wiki/PlanejamentoSprnt2)
+ * [Resultado](https://github.com/gestorpsi-mes-12017/gestorpsi/wiki/ResultadoSprint2)
 
