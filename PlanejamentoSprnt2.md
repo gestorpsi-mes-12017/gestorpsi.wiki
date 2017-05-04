@@ -1,6 +1,6 @@
 ## _Sprint_ 2
 
-A _Sprint_ 2 tem início no dia 10/04/2017 e conclusão no dia 20/04/2017 a fim de ajustar as datas de acordo com a disciplina. 
+A _Sprint_ 2 tem início no dia 10/04/2017 e conclusão no dia 20/04/2017.
 
 #### _Backlog_ da _Sprint_ 2
 
