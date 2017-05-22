@@ -1,0 +1,5 @@
+| **_Issues_**                                                                                                                      | **_Status_**                                                                                                                                    |
+|----------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| [Teste funcional em employee](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/14)| Não finalizado. |
+| [Teste funcional em client](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/15)| Não finalizado. |
+| [Teste funcional em organization](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/16)| Não finalizado. |
