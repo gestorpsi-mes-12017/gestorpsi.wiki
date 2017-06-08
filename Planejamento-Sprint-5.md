@@ -1,7 +1,6 @@
 ## _Sprint_ 5
 
-A _Sprint_ 5 tem início no dia 25/05/2017 e conclusão no dia 08/06/2017 e será a segunda _sprint_ individual 
- focada em _Clean Code_. E por isso, serão refatorados os módulos da Sprint anterior, _Client_, _Organization_, _Device_, _Place_ e _Student_ do _GestorPsi_.
+A _Sprint_ 5 tem início no dia 25/05/2017 e conclusão no dia 08/06/2017 e será a segunda _sprint_ individual e o foco será em _Clean Code_. Assim sendo, serão refatorados os módulos da Sprint anterior, _Client_, _Organization_, _Device_, _Place_ e _Student_ do _GestorPsi_.
 
 #### _Backlog_ da _Sprint_ 5
 
