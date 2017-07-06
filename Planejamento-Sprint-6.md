@@ -2,7 +2,7 @@
 
 A _Sprint_ 6 tem início no dia 15/06/2017 e conclusão no dia 27/06/2017 e será a terceira _sprint_ individual e o foco será em _SOLID_. Assim sendo, serão refatorados os módulos da Sprint anterior, _Client_, _Organization_, _Device_, _Place_ e _CareProfessional_ do _GestorPsi_.
 
-#### _Backlog_ da _Sprint_ 5
+#### _Backlog_ da _Sprint_ 6
 
 | **_Issues_**                                                                                                                      | **Responsáveis**                                                                                                                                    |
 |----------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
