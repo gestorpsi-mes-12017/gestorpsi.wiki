@@ -11,4 +11,4 @@ A _Sprint_ 6 tem início no dia 15/06/2017 e conclusão no dia 27/06/2017 e ser�
 |[Aplicar SOLID em _Organization_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/28)|  [Laércio Silva](https://github.com/laercios) |
 |[Aplicar SOLID em _Place_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/30)|[Paulo Markes](ShutUpPaulo)|
 |[Aplicar SOLID em _Device_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/32)|[Flávio Costa](https://github.com/SkiNgK)|
-|[Aplicar SOLID em _Student_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/29)|[Mateus Manuel](https://github.com/mateusmanuel)|
+|[Aplicar SOLID em _CareProfessional_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/29)|[Mateus Manuel](https://github.com/mateusmanuel)|
