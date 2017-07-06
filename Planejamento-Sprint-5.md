@@ -9,6 +9,6 @@ A _Sprint_ 5 tem início no dia 25/05/2017 e conclusão no dia 08/06/2017 e ser�
 |[Refatorar _Client_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/20)| [Renata Soares](https://github.com/renatasoares)|
 |[Refator _Employee_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/25)|[Vinicius Bandeira](https://github.com/viniciusbandeira)|
 |[Refatorar _Organization_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/24)|  [Laércio Silva](https://github.com/laercios) |
-|[Refatorar em _Place_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/22)|[Paulo Markes](ShutUpPaulo)|
-|[Refatorar em _Device_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/21)|[Flávio Costa](https://github.com/SkiNgK)|
-|[Refatorar em _Student_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/23)|[Mateus Manuel](https://github.com/mateusmanuel)|
+|[Refatorar _Place_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/22)|[Paulo Markes](ShutUpPaulo)|
+|[Refatorar _Device_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/21)|[Flávio Costa](https://github.com/SkiNgK)|
+|[Refatorar _Student_](https://github.com/gestorpsi-mes-12017/gestorpsi/issues/23)|[Mateus Manuel](https://github.com/mateusmanuel)|
